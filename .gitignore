@@ -7,6 +7,7 @@ secretkeys.py
 # Виртуальное окружение и кэш Python
 .venv/
 venv/
+/mlops_venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
