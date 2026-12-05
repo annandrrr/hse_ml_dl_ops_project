@@ -18,3 +18,8 @@ __pycache__/
 /data/
 /model.pkl
 /artifacts/model.pkl
+# Локальная база и артефакты MLflow
+/mlflow.db
+/mlflow.db-*
+/mlruns/
+/mlartifacts/
