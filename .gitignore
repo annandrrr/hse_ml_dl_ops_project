@@ -1,0 +1,15 @@
+# Ключи и локальные настройки
+.env
+.env.*
+!.env.example
+secretkeys.py
+
+# Виртуальное окружение и кэш Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Служебные файлы macOS
+.DS_Store
