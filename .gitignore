@@ -14,3 +14,5 @@ __pycache__/
 
 # Служебные файлы macOS
 .DS_Store
+
+/data/
